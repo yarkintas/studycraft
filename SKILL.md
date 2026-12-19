@@ -1,5 +1,5 @@
 ---
-name: academic-study-tactics
+name: studycraft
 description: >-
   Universal, discipline-agnostic academic study, exam-preparation, and project-defense
   playbook for university, college, and self-study courses across STEM, computing,
@@ -12,7 +12,7 @@ description: >-
   project/lab integrity tests, and second-language presentation Q&A cards (in any language).
 ---
 
-# Academic Study Tactics
+# Studycraft
 
 A practical, active-recall-first workflow for mastering any academic subject,
 preparing strategically for exams, and defending projects or presentations.

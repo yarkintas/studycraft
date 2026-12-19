@@ -1,4 +1,4 @@
-# Academic Study Tactics
+# Studycraft
 
 > **A universal, discipline-agnostic AI agent skill containing 22 battle-tested study, exam-preparation, and oral-defense tactics — works across STEM, computing, medicine, law, economics, business, and humanities in any language.**
 >
@@ -9,7 +9,7 @@
 ## English
 
 ### Why This Skill Exists
-Most AI tutors dump passive walls of text and generic textbook definitions. **Academic Study Tactics** turns any AI coding or chat agent into an active, exam-strategic study coach that adapts to your instructor's exact conventions, surfaces real exam traps, runs interactive micro-quizzes, and builds format-specific study guides.
+Most AI tutors dump passive walls of text and generic textbook definitions. **Studycraft** turns any AI coding or chat agent into an active, exam-strategic study coach that adapts to your instructor's exact conventions, surfaces real exam traps, runs interactive micro-quizzes, and builds format-specific study guides.
 
 ### Compatible Agents
 Follows the open `SKILL.md` standard (progressive disclosure with `references/`):
@@ -30,15 +30,15 @@ Write in **any language** (English, Turkish, Spanish, German, etc.). The agent e
 
 **Option 1 — One-line install via `skills` CLI (after publishing to GitHub):**
 ```bash
-npx skills add yarkintas/academic-study-tactics -g
+npx skills add yarkintas/studycraft -g
 ```
 
 **Option 2 — Manual copy (works immediately with a `.zip` or cloned folder):**
-- **Global (all courses/projects):** copy `academic-study-tactics/` into `~/.agents/skills/`
-- **Single course folder:** copy `academic-study-tactics/` into `<your-course-folder>/.agents/skills/`
+- **Global (all courses/projects):** copy `studycraft/` into `~/.agents/skills/`
+- **Single course folder:** copy `studycraft/` into `<your-course-folder>/.agents/skills/`
 
 ### Ready-to-Use Prompts
-- *"Using `academic-study-tactics`, build a 4-day countdown study plan and source map from the slides in this folder. My exam is closed-book and paper-only."*
+- *"Using `studycraft`, build a 4-day countdown study plan and source map from the slides in this folder. My exam is closed-book and paper-only."*
 - *"Teach me Chapter 3 interactively with analogies, full step-by-step traces, exam traps, and a short quiz after each subtopic."*
 - *"Audit every formula in our slides against `formula_sheet.pdf` and create a last-hour sheet separating ON SHEET vs. NOT ON SHEET."*
 - *"Build an open-book study guide with a 5-second keyword-to-page lookup index on page 1."*
@@ -51,7 +51,7 @@ npx skills add yarkintas/academic-study-tactics -g
 ## Türkçe
 
 ### Bu Skill Ne İşe Yarar?
-Standart AI yanıtları genellikle uzun, pasif özetler döker. **Academic Study Tactics**, yapay zekâyı aktif ve sınav odaklı bir çalışma koçuna çevirir: hocanın kendi kurallarını ve diyalektini sabitler, gerçek sınav tuzaklarını öne çıkarır, her alt konu sonunda interaktif sorular sorar ve sınav formatına (kapalı kitap, açık kitap, son saat, sözlü savunma) özel rehberler üretir.
+Standart AI yanıtları genellikle uzun, pasif özetler döker. **Studycraft**, yapay zekâyı aktif ve sınav odaklı bir çalışma koçuna çevirir: hocanın kendi kurallarını ve diyalektini sabitler, gerçek sınav tuzaklarını öne çıkarır, her alt konu sonunda interaktif sorular sorar ve sınav formatına (kapalı kitap, açık kitap, son saat, sözlü savunma) özel rehberler üretir.
 
 ### İçerik (6 Aşama · 22 Taktik)
 1. **Hazırlık & Eksik Teşhisi** — Kaynak haritası, hoca konvansiyonu kilitleme, bozuk/eksik not onarımı + syllabus boşluk yamama, blok bazlı geri sayım planı.
@@ -65,12 +65,12 @@ Standart AI yanıtları genellikle uzun, pasif özetler döker. **Academic Study
 
 **Yöntem 1 — GitHub üzerinden tek komut (yayınlandıktan sonra):**
 ```bash
-npx skills add yarkintas/academic-study-tactics -g
+npx skills add yarkintas/studycraft -g
 ```
 
 **Yöntem 2 — Klasör / `.zip` ile doğrudan kurulum:**
-- **Global (tüm derslerde):** `academic-study-tactics/` klasörünü `~/.agents/skills/` içine kopyala.
-- **Tek bir ders klasöründe:** `academic-study-tactics/` klasörünü `<ders-klasorun>/.agents/skills/` içine kopyala.
+- **Global (tüm derslerde):** `studycraft/` klasörünü `~/.agents/skills/` içine kopyala.
+- **Tek bir ders klasöründe:** `studycraft/` klasörünü `<ders-klasorun>/.agents/skills/` içine kopyala.
 
 ### Örnek Komutlar
 - *"Bu klasördeki slaytlarla 4 günlük blok çalışma planı ve kaynak haritası çıkar. Sınav kâğıt üstünde ve kapalı kitap."*
@@ -86,7 +86,7 @@ npx skills add yarkintas/academic-study-tactics -g
 ## Repository Structure
 
 ```text
-academic-study-tactics/
+studycraft/
 ├── SKILL.md                           # Core principles, localization rules, 6 operational modes
 ├── README.md                          # Bilingual documentation & installation guide (EN / TR)
 ├── LICENSE                            # MIT License
